@@ -23,7 +23,7 @@ I love turning ideas into interactive digital experiences. I'm a student develop
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 
 **Backend & Database**
@@ -48,14 +48,6 @@ I love turning ideas into interactive digital experiences. I'm a student develop
 - Exploring AI integration in everyday applications.
 - Improving my UI/UX and frontend development skills.
 - Participating in coding challenges and hackathons.
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=penguincoder&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=penguincoder&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
