@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Vidhyatharan Muraliharan!
+# 👋 Hey, I'm Vidhyatharan Muralitharan!
 
 ### 💻 Front-end Developer | 🐧 Linux Enthusiast | 🚀 Student & Builder
 
